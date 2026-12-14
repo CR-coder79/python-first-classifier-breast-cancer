@@ -1,0 +1,6 @@
+measure,value
+Accuracy,0.965
+Sensitivity (cancers found),0.925
+Specificity (benign correctly cleared),0.989
+Missed cancers (false negatives),4
+False alarms (false positives),1

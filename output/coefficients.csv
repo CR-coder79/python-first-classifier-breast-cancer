@@ -1,0 +1,31 @@
+,coefficient
+worst texture,1.366
+radius error,1.267
+worst symmetry,1.036
+mean concave points,0.963
+compactness error,-0.927
+worst area,0.889
+worst radius,0.887
+area error,0.878
+mean concavity,0.874
+worst concavity,0.868
+perimeter error,0.832
+worst perimeter,0.739
+worst concave points,0.718
+fractal dimension error,-0.6
+mean texture,0.552
+mean compactness,-0.472
+worst smoothness,0.443
+texture error,-0.431
+mean area,0.424
+concave points error,0.409
+mean smoothness,0.386
+mean perimeter,0.316
+mean radius,0.316
+symmetry error,-0.279
+smoothness error,0.263
+mean symmetry,-0.235
+worst compactness,-0.211
+mean fractal dimension,-0.103
+concavity error,-0.074
+worst fractal dimension,-0.002
